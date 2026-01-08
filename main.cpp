@@ -1,3 +1,4 @@
+#include <fstream>
 #include <iostream>
 #include <vector>
 #include <string>
@@ -40,9 +41,24 @@ vector<string> readLines(const string& filename) {
 }
 
 void printLines(const vector<string>& lines) {
-    // TODO: implement output to console
+    cout << "Printing lines:" << endl;
+    for (const auto& s : lines) {
+        cout << s << endl;
+    }
 }
 
 void writeLines(const vector<string>& lines, const string& filename) {
-    // TODO: implement writing to file
+    ofstream file(filename);
+
+    if (!file.is_open()) {
+        cout << "Cannot open output file: " << filename << endl;
+        return;
+    }
+
+    for (const auto& s : lines) {
+        file << s << endl;
+    }
+
+    file.close();
+    cout << "Saved to " << filename << endl;
 }
