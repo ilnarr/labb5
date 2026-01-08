@@ -1,6 +1,7 @@
 #include <iostream>
 #include <vector>
 #include <string>
+#include <fstream>
 
 using namespace std;
 
@@ -19,7 +20,23 @@ int main() {
 
 vector<string> readLines(const string& filename) {
     vector<string> lines;
-    // TODO: implement reading from file
+    ifstream file(filename);
+
+    if (!file.is_open()) {
+        cout << "Cannot open file: " << filename << endl;
+        return lines;
+    }
+
+    string line;
+    while (getline(file, line)) {
+        lines.push_back(line);
+    }
+
+    file.close();
+
+    // DEBUG (можно оставить, можно убрать):
+    cout << "DEBUG: Read " << lines.size() << " lines" << endl;
+
     return lines;
 }
 
