@@ -1,7 +1,32 @@
 #include <iostream>
+#include <vector>
+#include <string>
+
 using namespace std;
 
+vector<string> readLines(const string& filename);
+void printLines(const vector<string>& lines);
+void writeLines(const vector<string>& lines, const string& filename);
+
 int main() {
-    cout << "Hello world!" << endl;
+    vector<string> lines = readLines("input.txt");
+    printLines(lines);
+    writeLines(lines, "output.txt");
+
+    cout << "Program finished!" << endl;
     return 0;
+}
+
+vector<string> readLines(const string& filename) {
+    vector<string> lines;
+    // TODO: implement reading from file
+    return lines;
+}
+
+void printLines(const vector<string>& lines) {
+    // TODO: implement output to console
+}
+
+void writeLines(const vector<string>& lines, const string& filename) {
+    // TODO: implement writing to file
 }
