@@ -1,0 +1,28 @@
+# executables
+*.exe
+*.out
+*.app
+
+# object files
+*.o
+*.obj
+
+# build folders
+build/
+Debug/
+Release/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# temp
+*.log
