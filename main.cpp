@@ -34,9 +34,8 @@ vector<string> readLines(const string& filename) {
 
     file.close();
 
-    // DEBUG (можно оставить, можно убрать):
+    // DEBUG (можно оставить, можно убрать ес чо):
     cout << "DEBUG: Read " << lines.size() << " lines" << endl;
-
     return lines;
 }
 
